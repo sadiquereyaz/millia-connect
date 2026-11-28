@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.ExposedDropdownMenu
 import androidx.compose.material3.ExposedDropdownMenuBox
 import androidx.compose.material3.ExposedDropdownMenuDefaults
 import androidx.compose.material3.MaterialTheme
@@ -64,7 +65,7 @@ fun DropDownField(
                 modifier = Modifier
                     .fillMaxWidth()
                     .height(65.dp)
-                    .menuAnchor()
+//                    .menuAnchor()
                     .padding(horizontal = 12.dp),
                 shape = RoundedCornerShape(8.dp),
               colors = OutlinedTextFieldDefaults.colors(

@@ -73,7 +73,7 @@ fun DropdownInsteaComposable(
                 }
             }) {
             OutlinedTextField(
-                modifier = modifier.menuAnchor(),
+//                modifier = modifier.menuAnchor(),
                 value = selectedOption?:"",
                 onValueChange = {},
                 readOnly = true,

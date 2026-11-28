@@ -10,10 +10,10 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.ExposedDropdownMenu
 import androidx.compose.material3.ExposedDropdownMenuBox
 import androidx.compose.material3.ExposedDropdownMenuDefaults
 import androidx.compose.material3.HorizontalDivider
-import androidx.compose.material3.MenuAnchorType
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
@@ -48,7 +48,7 @@ fun DropDownComposable(
         OutlinedTextField(
             shape = RoundedCornerShape(50),
             modifier = Modifier.animateContentSize()
-                .menuAnchor(MenuAnchorType.PrimaryNotEditable, enabled)
+//                .menuAnchor(MenuAnchorType.PrimaryNotEditable, enabled)
                 //.exposedDropdownSize(matchTextFieldWidth = true)
                 .fillMaxWidth(),
             value = value,
@@ -68,7 +68,6 @@ fun DropDownComposable(
         ExposedDropdownMenu(
             expanded = expanded,
             onDismissRequest = { expanded = false },
-            matchTextFieldWidth = true,
         ) {
             options.forEachIndexed { index, selectionOption ->
                 DropdownMenuItem(

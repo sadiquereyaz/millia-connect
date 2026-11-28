@@ -55,7 +55,7 @@ class BaseApplication : Application() {
                 attendanceModule,
             )
         }
-        Mappls.getInstance(this)
+//        Mappls.getInstance(this)
 
         if (BuildConfig.DEBUG) {
             Timber.plant(Timber.DebugTree())

@@ -4,7 +4,7 @@ coilCompose = "2.7.0"
 mapplsBom = "2.0.0"
 pdfViewer = "2.3.7"
 room = "2.7.1"
-ksp = "2.0.0-1.0.24"        # kotlin version of this project - kotlin compatible ksp version
+ksp = "2.3.6"        # kotlin version of this project - kotlin compatible ksp version
 swiperefreshlayout = "1.2.0-beta01"
 
 # Google Accompanist - Jetpack Compose utilities and extensions
@@ -15,7 +15,7 @@ accompanistPermissions = "0.32.0"
 # Android Gradle Plugin (AGP) - Core build system for Android projects
 # The primary plugin for building Android applications and libraries. It handles compilation,
 # packaging, resource processing, and more.
-agp = "8.8.0"
+agp = "9.1.1"
 
 # AndroidX DataStore - Modern data storage solution replacing SharedPreferences
 # datastorePreferences: Specifically for storing simple key-value pairs in a type-safe and
@@ -47,7 +47,7 @@ koin-bom = "4.0.2"
 
 # Kotlin - Programming language and compiler versions
 # The version of the Kotlin language compiler used across the project.
-kotlin = "2.0.0"
+kotlin = "2.2.10"
 # kotlinSerialization: The version of the Kotlinx Serialization plugin.
 # Used for converting Kotlin objects to and from formats like JSON.
 kotlinSerialization = "1.9.0"
@@ -61,7 +61,7 @@ coreKtx = "1.15.0"
 junit = "4.13.2"
 # junitVersion: Version for AndroidX JUnit extensions.
 junitVersion = "1.2.1"
-# espressoCore: Core library for Android UI instrumentation testing. Used to test UI interactions.
+# espressoCore: Core library fo r Android UI instrumentation testing. Used to test UI interactions.
 espressoCore = "3.6.1"
 
 # Kotlin Coroutines - Asynchronous programming support
@@ -88,7 +88,7 @@ activityCompose = "1.10.0"
 # Jetpack Compose - Modern declarative UI toolkit
 # composeBom: Bill of Materials (BoM) for Jetpack Compose. It centralizes all Compose library
 # versions to ensure compatibility and simplify dependency management.
-composeBom = "2024.04.01"
+composeBom = "2026.11.01"
 
 # OkHttp - HTTP client library for efficient network requests
 # A popular, efficient, and well-maintained HTTP client for making network requests.
@@ -219,6 +219,8 @@ androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", versi
 # Provides modern Material You design system components and theming for your Compose UI.
 androidx-material3 = { group = "androidx.compose.material3", name = "material3" }
 androidx-material-icons-extended = { group = "androidx.compose.material", name = "material-icons-extended" }
+# Standard icons (Home, Add, Delete, etc.)
+androidx-material-icons-core = { group = "androidx.compose.material", name = "material-icons-core" }
 
 # Core Compose UI runtime and fundamental composable functions
 # Foundation for all Compose UI elements including layouts, modifiers, and state management
